@@ -2,7 +2,10 @@
 
 Aplikasi web untuk manajemen perpustakaan sekolah (SMK) yang dibangun menggunakan Laravel dan Filament. Aplikasi ini memiliki dua hak akses: Admin (Pustakawan) dan Anggota (Siswa/Guru).
 
+![Tampilan Login Admin](.github/images/admin-login.png)
 ![Tampilan Dashboard Admin](.github/images/admin-dashboard.png)
+![Tampilan Login User](.github/images/user-login.png)
+![Tampilan Dashboard User](.github/images/dashboard-user.png)
 
 ## Fitur Utama
 
